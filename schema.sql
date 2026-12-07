@@ -24,6 +24,8 @@ drop policy if exists "participants can create demo visits" on public.cyberlab_v
 drop policy if exists "participants can create demo events" on public.cyberlab_events;
 drop policy if exists "authenticated instructors can read visits" on public.cyberlab_visits;
 drop policy if exists "authenticated instructors can read events" on public.cyberlab_events;
+drop policy if exists "instructors with app role can read visits" on public.cyberlab_visits;
+drop policy if exists "instructors with app role can read events" on public.cyberlab_events;
 
 create policy "participants can create demo visits"
 on public.cyberlab_visits for insert to anon
@@ -36,12 +38,7 @@ with check (
 
 create policy "participants can create demo events"
 on public.cyberlab_events for insert to anon
-with check (
-  event_type in ('claim_clicked','simulation_completed')
-  and exists (
-    select 1 from public.cyberlab_visits v where v.id = visit_id
-  )
-);
+with check (event_type in ('claim_clicked','simulation_completed'));
 
 create policy "instructors with app role can read visits"
 on public.cyberlab_visits for select to authenticated
