@@ -1,1 +1,44 @@
-
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080d1b">
+<title>CyberLab | محاكاة توعوية</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+</head>
+<body class="student-page">
+<main class="offer" id="simulation">
+  <div class="game-mark">CYBER<span>LAB</span></div>
+  <div class="diamond" aria-hidden="true">◇</div>
+  <p class="eyebrow">تجربة توعوية تفاعلية</p>
+  <h1>هل يمكنك تمييز <em>العرض المشبوه؟</em></h1>
+  <p class="sub">أمامك رسالة تجريبية تحاكي أساليب الإغراء الشائعة على الإنترنت. افحصها قبل المتابعة.</p>
+  <div class="reward">
+    <strong>عرض تجريبي</strong>
+    <small>افحص الرابط قبل الضغط</small>
+  </div>
+  <button id="claim" type="button">متابعة وفحص الرسالة</button>
+  <p id="status" class="status" role="status" aria-live="polite"></p>
+  <p class="fineprint">محاكاة تعليمية مصرح بها. نسجل التفاعل بمعرّف عشوائي وفئة الجهاز والمتصفح فقط، ولا نجمع كلمات مرور أو بيانات شخصية أو عنوان IP.</p>
+</main>
+<section id="lesson" class="lesson hidden" aria-live="polite">
+  <div class="lesson-card">
+    <div class="lesson-icon">🛡️</div>
+    <p class="eyebrow">CYBERLAB AWARENESS</p>
+    <h2>توقّف، تحقّق، ثم قرّر</h2>
+    <p>هذه كانت محاكاة توعوية وليست عرضاً حقيقياً. الهدف هو التدرّب على اكتشاف الرسائل التي تحاول دفعك إلى التصرّف بسرعة.</p>
+    <ul>
+      <li>تحقّق من عنوان الموقع والجهة المرسلة.</li>
+      <li>احذر الوعود المبالغ فيها والمهل المستعجلة.</li>
+      <li>لا تدخل كلمة المرور أو رمز التحقق عبر رابط وصل برسالة.</li>
+      <li>افتح الموقع الرسمي بنفسك عند الشك.</li>
+    </ul>
+    <div class="lesson-note">تذكّر: لا تشارك كلمات المرور أو رموز التحقق مع أي شخص.</div>
+  </div>
+</section>
+<script src="app.js"></script>
+</body>
+</html>
